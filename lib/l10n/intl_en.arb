@@ -2868,5 +2868,6 @@
                 "type": "int"
             }
         }
-    }
+    },
+    "spoiler": "Spoiler"
 }
